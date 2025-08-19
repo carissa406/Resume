@@ -1,0 +1,205 @@
+
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Carissa Hicks} \\ \vspace{1pt}
+    \small 253-273-3480 $|$ \href{mailto:x@x.com}{\underline{hicks.carissa@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/...}{\underline{linkedin.com/in/hickscarissa}} $|$
+    \href{https://github.com/...}{\underline{github.com/carissa406}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Illinois}{Springfield, IL}
+      {Master of Science in Data Analytics}{Aug. 2020 -- Dec 2022}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Front End Supervisor}{May 2024 -- Present}
+      {Ross Dress For Less}{Puyallup, WA}
+      \resumeItemListStart
+        \resumeItem{Supervised and trained cashiers ensuring efficient daily operations}
+        \resumeItem{Resolved customer issues promptly, demonstrating problem solving and communication skills}
+        \resumeItem{Maintained front-end operations independently during peak hours, processing transactions under strict time constraints}
+      \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    \resumeSubheading
+      {Data Analyst}{Apr. 2021 -- May. 2024}
+      {The Good Feet Store}{Milwaukee, WI}
+      \resumeItemListStart
+        \resumeItem{Reviewed and analyzed video footage from 20+ retail locations to verify sales reports and ensure data accuracy}
+        \resumeItem{Cross-checked transactions and customer traffic data to identify discrepancies and potential reporting errors}
+        \resumeItem{Recorded and organized verified data in Excel, creating detailed reports for management review}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Office Assistant}{Jun 2019 -- Mar 2020}
+      {City of Milwaukee Health Department}{Milwaukee, WI}
+      \resumeItemListStart
+        \resumeItem{Provided administrative support, including data entry, filing, and document management to ensure smooth office operations of the Lead Hazard Reduction Program}
+        \resumeItem{Cleared a backlog of 5 months by entering 200+ blood lead test results per day into HHLPSS database}
+        \resumeItem{Supported the closure of 450 historical open cases in the span of one month by scheduling home visits for nursing team}
+        \resumeItem{Identified flaws in the data entry process for the water filter distribution program, detecting repeat requests from the same individuals and preventing misuse of government resources}
+        \resumeItem{Designed a Microsoft Access database integrated with Milwaukee property records to track water filter distribution}
+        \resumeItem{Assisted with planning and execution of community events, supporting outreach and engagement initiatives}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Retirement Dashboard} $|$ \emph{Python, Streamlit, numpy, pandas}}{June 2025}
+          \resumeItemListStart
+            \resumeItem{Developed an interactive retirement planning dashboard using Streamlit, allowing users to model and visualize future retirement scenarios}
+            \resumeItem{Allowed users to input salary, savings rate, and retirement age to generate projected retirement balances}
+            \resumeItem{Created clear visualizations with graphs and simple UI to communicate retirement projections}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{McDonald's Review  Analysis} $|$ \emph{Python, matplotlib, seaborn, plotly, wordcloud}}{May 2025}
+          \resumeItemListStart
+            \resumeItem{Performed sentiment analysis on customer reviews to identify trends and insights}
+            \resumeItem{Processed and cleaned textual data using NLTK to prepare for analysis}
+            \resumeItem{Presented findings through clear visualizations to facilitate data-driven decision making}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, Python, SQL, R} \\
+     \textbf{Developer Tools}{: Git, Visual Studio, PyCharm, Jupyter Notebook, RStudio} \textbf{Libraries}{: pandas, NumPy, Matplotlib, plotly, NLTK, BeautifulSoup, ggplot2, tidyverse, TensorFlow, Keras} }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
